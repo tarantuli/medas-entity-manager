@@ -11,14 +11,19 @@ use Medas\EntityManager\Selector\Calculations\Calculation;
  */
 class Property implements Operant, Calculation
 {
-    public static function c(string $name, string|null $entity = null): static
+    public static function c(string $name, string|null $entity = null, string|null $joinAlias = null): static
     {
-        return new static($name, $entity);
+        return new static($name, $entity, $joinAlias);
     }
 
+    /**
+     * @param string|null $joinAlias the alias of the Join this property is read through, when the entity was joined
+     *                               under one; $entity still names the entity, for its metadata
+     */
     public function __construct(
         public string      $name,
         public string|null $entity = null,
+        public string|null $joinAlias = null,
     )
     {
     }
