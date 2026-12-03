@@ -14,7 +14,7 @@ use Medas\Core\{
     Interfaces\SettableCollection,
     Interfaces\TracksChanges
 };
-use Medas\EntityManager\MetaData;
+use Medas\EntityManager\{Exceptions\PropertyCannotBeNull, MetaData};
 
 #[Service]
 readonly class ValueSetter
@@ -53,10 +53,15 @@ readonly class ValueSetter
      * field's source. Distinct from setValues() (raw property hydration, e.g.
      * loading from storage): here a field's source may be a method or route
      * through a setter, so it can't just be assigned. Values are expected
-     * pre-filtered by the normalizer to the fields allowed for the operation.
+     * pre-filtered by the normaliser to the fields allowed for the operation.
+     *
+     * Null for a property that does not allow it is refused before anything is
+     * applied (PropertyCannotBeNull): it comes from the request, not from storage.
      */
     public function applyWritable(MetaData $metaData, object $entity, array $values): void
     {
+        $this->refuseNullsNotAllowed($metaData, $values);
+
         foreach ($metaData->writableFields as $field) {
             if (!array_key_exists($field->source, $values)) {
                 continue;
@@ -74,6 +79,25 @@ readonly class ValueSetter
                 // Plain property: reuse set() for its casting and collection
                 // handling.
                 $this->set($metaData, $entity, $field->source, $value);
+            }
+        }
+    }
+
+    // Only plain properties: a field backed by a method or a setter is given the value
+    // as it is, and the method or setter decides what null means for it.
+    private function refuseNullsNotAllowed(MetaData $metaData, array $values): void
+    {
+        foreach ($metaData->writableFields as $field) {
+            $isPlainProperty = !$field->isMethod && $field->setter === null;
+
+            if (!$isPlainProperty || !array_key_exists($field->source, $values) || $values[$field->source] !== null) {
+                continue;
+            }
+
+            $property = $metaData->property($field->source, ignoreUnknownProperties: true);
+
+            if ($property !== null && !$property->allowsPhpType('null')) {
+                throw new PropertyCannotBeNull($metaData->className, $field->name);
             }
         }
     }
