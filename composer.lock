@@ -4,25 +4,25 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ed243de67275df522f3b08f03c3bc5aa",
+    "content-hash": "f69bd865039b9ff86dc947125ab46b04",
     "packages": [
         {
             "name": "morphp/medas-console",
-            "version": "v4.1.3",
+            "version": "v4.1.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-console.git",
-                "reference": "d570d847887fea51b12f3791ab3de9a3ba021ad7"
+                "reference": "7a1c56b794ff61b8f793ddade3e6dda767e9c6b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-console/zipball/d570d847887fea51b12f3791ab3de9a3ba021ad7",
-                "reference": "d570d847887fea51b12f3791ab3de9a3ba021ad7",
+                "url": "https://api.github.com/repos/tarantuli/medas-console/zipball/7a1c56b794ff61b8f793ddade3e6dda767e9c6b5",
+                "reference": "7a1c56b794ff61b8f793ddade3e6dda767e9c6b5",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "morphp/medas-core": "^3|^4",
+                "morphp/medas-core": "^3|^4|^5",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -50,23 +50,23 @@
                 "console"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-console/tree/v4.1.3",
+                "source": "https://github.com/tarantuli/medas-console/tree/v4.1.4",
                 "issues": "https://github.com/tarantuli/medas-console/issues"
             },
-            "time": "2026-09-04T09:25:59+00:00"
+            "time": "2026-12-14T11:12:51+00:00"
         },
         {
             "name": "morphp/medas-core",
-            "version": "v4.8.1",
+            "version": "v5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-core.git",
-                "reference": "b09da1f852df699017b1404e6e7f528d82ae6ecb"
+                "reference": "f01309dc0609c3301147e7e7e60546ae7f76c646"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-core/zipball/b09da1f852df699017b1404e6e7f528d82ae6ecb",
-                "reference": "b09da1f852df699017b1404e6e7f528d82ae6ecb",
+                "url": "https://api.github.com/repos/tarantuli/medas-core/zipball/f01309dc0609c3301147e7e7e60546ae7f76c646",
+                "reference": "f01309dc0609c3301147e7e7e60546ae7f76c646",
                 "shasum": ""
             },
             "require": {
@@ -88,6 +88,9 @@
                     "Medas\\CoreTest\\": "tests/"
                 }
             },
+            "license": [
+                "MPL-2.0"
+            ],
             "authors": [
                 {
                     "name": "Patrick Morpey",
@@ -99,27 +102,27 @@
                 "medas"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-core/tree/v4.8.1",
+                "source": "https://github.com/tarantuli/medas-core/tree/v5.0.0",
                 "issues": "https://github.com/tarantuli/medas-core/issues"
             },
-            "time": "2026-10-22T07:15:36+00:00"
+            "time": "2026-12-14T11:10:42+00:00"
         },
         {
             "name": "morphp/medas-object-to-array-serializer",
-            "version": "v3.2.5",
+            "version": "v3.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-object-to-array-serializer.git",
-                "reference": "384ffb61882536d87fef327e6fb32484b266d9d0"
+                "reference": "eb4ba9fc1b18f0d44e512358b498a4c2d8cc9f8e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-object-to-array-serializer/zipball/384ffb61882536d87fef327e6fb32484b266d9d0",
-                "reference": "384ffb61882536d87fef327e6fb32484b266d9d0",
+                "url": "https://api.github.com/repos/tarantuli/medas-object-to-array-serializer/zipball/eb4ba9fc1b18f0d44e512358b498a4c2d8cc9f8e",
+                "reference": "eb4ba9fc1b18f0d44e512358b498a4c2d8cc9f8e",
                 "shasum": ""
             },
             "require": {
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^4|^5",
                 "morphp/medas-php-class-analysis": "^3",
                 "php": "^8.4"
             },
@@ -151,29 +154,29 @@
                 "data manipulation"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-object-to-array-serializer/tree/v3.2.5",
+                "source": "https://github.com/tarantuli/medas-object-to-array-serializer/tree/v3.3.1",
                 "issues": "https://github.com/tarantuli/medas-object-to-array-serializer/issues"
             },
-            "time": "2026-09-24T13:46:27+00:00"
+            "time": "2026-12-14T11:48:14+00:00"
         },
         {
             "name": "morphp/medas-php-class-analysis",
-            "version": "v3.1.5",
+            "version": "v3.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-php-class-analysis.git",
-                "reference": "a8751126d9f17a381b67e75a7928b673adb9dcbe"
+                "reference": "35a9a8c7e1ba74fb0511c9c97f43fd57ff3774c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-php-class-analysis/zipball/a8751126d9f17a381b67e75a7928b673adb9dcbe",
-                "reference": "a8751126d9f17a381b67e75a7928b673adb9dcbe",
+                "url": "https://api.github.com/repos/tarantuli/medas-php-class-analysis/zipball/35a9a8c7e1ba74fb0511c9c97f43fd57ff3774c1",
+                "reference": "35a9a8c7e1ba74fb0511c9c97f43fd57ff3774c1",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "morphp/medas-core": "^4",
-                "morphp/medas-php-tokenizer": "^3",
+                "morphp/medas-core": "^4|^5",
+                "morphp/medas-php-tokenizer": "^4.1",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -203,28 +206,28 @@
                 "backend"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-php-class-analysis/tree/v3.1.5",
+                "source": "https://github.com/tarantuli/medas-php-class-analysis/tree/v3.2.3",
                 "issues": "https://github.com/tarantuli/medas-php-class-analysis/issues"
             },
-            "time": "2026-10-22T07:39:07+00:00"
+            "time": "2026-12-14T11:55:00+00:00"
         },
         {
             "name": "morphp/medas-php-tokenizer",
-            "version": "v3.1.7",
+            "version": "v4.1.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-php-tokenizer.git",
-                "reference": "e284cbc96b0ec13633ddb28210963644731341ad"
+                "reference": "2b0d3ef621211bc7c7e5ee966ff2393759eaf458"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-php-tokenizer/zipball/e284cbc96b0ec13633ddb28210963644731341ad",
-                "reference": "e284cbc96b0ec13633ddb28210963644731341ad",
+                "url": "https://api.github.com/repos/tarantuli/medas-php-tokenizer/zipball/2b0d3ef621211bc7c7e5ee966ff2393759eaf458",
+                "reference": "2b0d3ef621211bc7c7e5ee966ff2393759eaf458",
                 "shasum": ""
             },
             "require": {
                 "morphp/medas-console": "^4",
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^4|^5",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -255,10 +258,10 @@
                 "backend"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-php-tokenizer/tree/v3.1.7",
+                "source": "https://github.com/tarantuli/medas-php-tokenizer/tree/v4.1.12",
                 "issues": "https://github.com/tarantuli/medas-php-tokenizer/issues"
             },
-            "time": "2026-10-22T07:34:55+00:00"
+            "time": "2026-12-14T11:59:01+00:00"
         },
         {
             "name": "psr/event-dispatcher",
@@ -376,21 +379,21 @@
         },
         {
             "name": "morphp/medas-config-manager",
-            "version": "v3.2.6",
+            "version": "v3.2.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-config-manager.git",
-                "reference": "73a7209610e459c1f7cbd4ad7dbf202ea4d487dd"
+                "reference": "6f61f60821d0c6110c7c7cfa36ee20028af966ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-config-manager/zipball/73a7209610e459c1f7cbd4ad7dbf202ea4d487dd",
-                "reference": "73a7209610e459c1f7cbd4ad7dbf202ea4d487dd",
+                "url": "https://api.github.com/repos/tarantuli/medas-config-manager/zipball/6f61f60821d0c6110c7c7cfa36ee20028af966ff",
+                "reference": "6f61f60821d0c6110c7c7cfa36ee20028af966ff",
                 "shasum": ""
             },
             "require": {
                 "morphp/medas-console": "^4",
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^5",
                 "morphp/medas-service-manager": "^4",
                 "php": "^8.4",
                 "symfony/yaml": "^7.3",
@@ -422,30 +425,30 @@
                 "configuration"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-config-manager/tree/v3.2.6",
+                "source": "https://github.com/tarantuli/medas-config-manager/tree/v3.2.8",
                 "issues": "https://github.com/tarantuli/medas-config-manager/issues"
             },
-            "time": "2026-08-13T08:29:16+00:00"
+            "time": "2026-12-14T11:47:01+00:00"
         },
         {
             "name": "morphp/medas-config-options",
-            "version": "v3.0.22",
+            "version": "v3.0.23",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-config-options.git",
-                "reference": "d89ad48b111bd2b3ab99bf40608d317a32a54bcd"
+                "reference": "aefa1b8e1524ba7947b8d8c31e495d71133e3b83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-config-options/zipball/d89ad48b111bd2b3ab99bf40608d317a32a54bcd",
-                "reference": "d89ad48b111bd2b3ab99bf40608d317a32a54bcd",
+                "url": "https://api.github.com/repos/tarantuli/medas-config-options/zipball/aefa1b8e1524ba7947b8d8c31e495d71133e3b83",
+                "reference": "aefa1b8e1524ba7947b8d8c31e495d71133e3b83",
                 "shasum": ""
             },
             "require": {
                 "ext-ctype": "*",
                 "ext-mbstring": "*",
                 "morphp/medas-console": "^4",
-                "morphp/medas-core": "^4.6",
+                "morphp/medas-core": "^4.6|^5",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -477,27 +480,27 @@
                 "configuration"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-config-options/tree/v3.0.22",
+                "source": "https://github.com/tarantuli/medas-config-options/tree/v3.0.23",
                 "issues": "https://github.com/tarantuli/medas-config-options/issues"
             },
-            "time": "2026-10-22T07:59:19+00:00"
+            "time": "2026-12-14T11:57:16+00:00"
         },
         {
             "name": "morphp/medas-events",
-            "version": "v3.1.7",
+            "version": "v3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-events.git",
-                "reference": "a478ce3993e81fd336bd41cdc182f7fbf6f44a87"
+                "reference": "02324093211dfea2bb16351acd27f3e01dcc16a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-events/zipball/a478ce3993e81fd336bd41cdc182f7fbf6f44a87",
-                "reference": "a478ce3993e81fd336bd41cdc182f7fbf6f44a87",
+                "url": "https://api.github.com/repos/tarantuli/medas-events/zipball/02324093211dfea2bb16351acd27f3e01dcc16a2",
+                "reference": "02324093211dfea2bb16351acd27f3e01dcc16a2",
                 "shasum": ""
             },
             "require": {
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^4|^5",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -527,27 +530,27 @@
                 "events"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-events/tree/v3.1.7",
+                "source": "https://github.com/tarantuli/medas-events/tree/v3.2.0",
                 "issues": "https://github.com/tarantuli/medas-events/issues"
             },
-            "time": "2026-10-12T13:12:38+00:00"
+            "time": "2026-12-14T11:58:17+00:00"
         },
         {
             "name": "morphp/medas-file-system",
-            "version": "v3.0.6",
+            "version": "v3.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-file-system.git",
-                "reference": "2801a63f8683e924dbb2785796a169a1148a8ae6"
+                "reference": "70b90b5118bacce645987d8a435be8a24dc05f52"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-file-system/zipball/2801a63f8683e924dbb2785796a169a1148a8ae6",
-                "reference": "2801a63f8683e924dbb2785796a169a1148a8ae6",
+                "url": "https://api.github.com/repos/tarantuli/medas-file-system/zipball/70b90b5118bacce645987d8a435be8a24dc05f52",
+                "reference": "70b90b5118bacce645987d8a435be8a24dc05f52",
                 "shasum": ""
             },
             "require": {
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^4|^5",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -578,42 +581,33 @@
                 "storage"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-file-system/tree/v3.0.6",
+                "source": "https://github.com/tarantuli/medas-file-system/tree/v3.0.7",
                 "issues": "https://github.com/tarantuli/medas-file-system/issues"
             },
-            "time": "2026-10-11T12:35:31+00:00"
+            "time": "2026-12-14T11:52:25+00:00"
         },
         {
             "name": "morphp/medas-object-instantiator",
-            "version": "v4.0.12",
+            "version": "v4.0.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-object-instantiator.git",
-                "reference": "a77d90845f6d11d16ea11297dceb616e650ae018"
+                "reference": "49e96ebcd68df90c6ef660127cfbfe3443ba73a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-object-instantiator/zipball/a77d90845f6d11d16ea11297dceb616e650ae018",
-                "reference": "a77d90845f6d11d16ea11297dceb616e650ae018",
+                "url": "https://api.github.com/repos/tarantuli/medas-object-instantiator/zipball/49e96ebcd68df90c6ef660127cfbfe3443ba73a4",
+                "reference": "49e96ebcd68df90c6ef660127cfbfe3443ba73a4",
                 "shasum": ""
             },
             "require": {
-                "morphp/medas-core": "^4.6",
+                "morphp/medas-core": "^5",
                 "php": "^8.4"
-            },
-            "require-dev": {
-                "morphp/medas-service-manager": "^4",
-                "phpunit/phpunit": "^10"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
                     "Medas\\ObjectInstantiator\\": "src/"
-                }
-            },
-            "autoload-dev": {
-                "psr-4": {
-                    "Medas\\ObjectInstantiatorTest\\": "tests/"
                 }
             },
             "authors": [
@@ -627,29 +621,29 @@
                 "services"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-object-instantiator/tree/v4.0.12",
+                "source": "https://github.com/tarantuli/medas-object-instantiator/tree/v4.0.15",
                 "issues": "https://github.com/tarantuli/medas-object-instantiator/issues"
             },
-            "time": "2026-10-12T12:20:05+00:00"
+            "time": "2026-12-14T11:26:49+00:00"
         },
         {
             "name": "morphp/medas-service-manager",
-            "version": "v4.0.23",
+            "version": "v4.0.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-service-manager.git",
-                "reference": "b67cfd30bd23a5d9f2cfa4529d8a5fe9664d0d7a"
+                "reference": "0400fb955a5740901a23b37e6a83d86a7d7eca10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-service-manager/zipball/b67cfd30bd23a5d9f2cfa4529d8a5fe9664d0d7a",
-                "reference": "b67cfd30bd23a5d9f2cfa4529d8a5fe9664d0d7a",
+                "url": "https://api.github.com/repos/tarantuli/medas-service-manager/zipball/0400fb955a5740901a23b37e6a83d86a7d7eca10",
+                "reference": "0400fb955a5740901a23b37e6a83d86a7d7eca10",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
                 "morphp/medas-console": "^4",
-                "morphp/medas-core": "^4.5",
+                "morphp/medas-core": "^5",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -677,10 +671,10 @@
                 "services"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-service-manager/tree/v4.0.23",
+                "source": "https://github.com/tarantuli/medas-service-manager/tree/v4.0.28",
                 "issues": "https://github.com/tarantuli/medas-service-manager/issues"
             },
-            "time": "2026-10-16T09:00:51+00:00"
+            "time": "2026-12-14T11:28:21+00:00"
         },
         {
             "name": "myclabs/deep-copy",
@@ -744,16 +738,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -795,9 +789,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00"
+            "time": "2026-11-28T17:47:43+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -1315,16 +1309,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "10.5.66",
+            "version": "10.5.67",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "747c9889613d0b3ffa08b74272e50ed3b8fa6d72"
+                "reference": "1f3e67dd433817bddfc64afab63977cc4b011374"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/747c9889613d0b3ffa08b74272e50ed3b8fa6d72",
-                "reference": "747c9889613d0b3ffa08b74272e50ed3b8fa6d72",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/1f3e67dd433817bddfc64afab63977cc4b011374",
+                "reference": "1f3e67dd433817bddfc64afab63977cc4b011374",
                 "shasum": ""
             },
             "require": {
@@ -1396,7 +1390,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/10.5.66"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/10.5.67"
             },
             "funding": [
                 {
@@ -1404,7 +1398,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-10-05T05:46:26+00:00"
+            "time": "2026-11-13T11:07:03+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -2361,16 +2355,16 @@
         },
         {
             "name": "symfony/deprecation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/deprecation-contracts.git",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d"
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/f3202fa1b5097b0af062dc978b32ecf63404e31d",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d",
+                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
                 "shasum": ""
             },
             "require": {
@@ -2383,7 +2377,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -2408,7 +2402,7 @@
             "description": "A generic function and convention to trigger deprecation notices",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -2428,7 +2422,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -2515,16 +2509,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "4d5d331bf731e0aedbc6b2f5e61135b7b7996a72"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/4d5d331bf731e0aedbc6b2f5e61135b7b7996a72",
-                "reference": "4d5d331bf731e0aedbc6b2f5e61135b7b7996a72",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -2576,7 +2570,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -2596,7 +2590,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-24T15:19:04+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -2684,16 +2678,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v7.4.21",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "044907929c7999814378be22da34722c7a86bad4"
+                "reference": "aff124a9e6e9d8da659334c89de17bc19a783a7c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/044907929c7999814378be22da34722c7a86bad4",
-                "reference": "044907929c7999814378be22da34722c7a86bad4",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/aff124a9e6e9d8da659334c89de17bc19a783a7c",
+                "reference": "aff124a9e6e9d8da659334c89de17bc19a783a7c",
                 "shasum": ""
             },
             "require": {
@@ -2736,7 +2730,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v7.4.21"
+                "source": "https://github.com/symfony/yaml/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -2756,7 +2750,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-12T12:34:30+00:00"
+            "time": "2026-12-10T09:57:53+00:00"
         },
         {
             "name": "theseer/tokenizer",
@@ -2810,16 +2804,16 @@
         },
         {
             "name": "vlucas/phpdotenv",
-            "version": "v5.7.0",
+            "version": "v5.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpdotenv/phpdotenv.git",
-                "reference": "301c07936b16d88628b126b01d082ba153cf4c40"
+                "reference": "ba37876e98122ca15151247ce1187d20ee8bf4e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/301c07936b16d88628b126b01d082ba153cf4c40",
-                "reference": "301c07936b16d88628b126b01d082ba153cf4c40",
+                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/ba37876e98122ca15151247ce1187d20ee8bf4e0",
+                "reference": "ba37876e98122ca15151247ce1187d20ee8bf4e0",
                 "shasum": ""
             },
             "require": {
@@ -2846,7 +2840,7 @@
                     "forward-command": false
                 },
                 "branch-alias": {
-                    "dev-master": "5.6-dev"
+                    "dev-master": "5.8-dev"
                 }
             },
             "autoload": {
@@ -2877,8 +2871,8 @@
                 "environment"
             ],
             "support": {
-                "issues": "https://github.com/vlucas/phpdotenv/issues",
-                "source": "https://github.com/vlucas/phpdotenv/tree/v5.7.0"
+                "issues": "https://github.com/phpdotenv/phpdotenv/issues",
+                "source": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.1"
             },
             "funding": [
                 {
@@ -2890,7 +2884,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-08-24T18:07:49+00:00"
+            "time": "2026-11-23T00:53:11+00:00"
         }
     ],
     "aliases": [],

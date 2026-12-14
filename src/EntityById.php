@@ -62,11 +62,9 @@ readonly class EntityById implements CompilableArgumentProcessor
         return null;
     }
 
-    /**
-     * @param CompiledValue $compiled
-     */
     public function processCompiled(object $compiled, mixed $argument): mixed
     {
+        /** @var CompiledValue $compiled */
         // Only a scalar can stand in for an entity as its id; leave nulls,
         // already-hydrated objects and everything else untouched.
         if (!is_scalar($argument)) {
